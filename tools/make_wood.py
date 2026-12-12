@@ -27,9 +27,10 @@ grain = grain**1.6
 fine = pnoise(1, 60, 2) * 0.5 + pnoise(40, 90, 2) * 0.35   # fine pores / streaks
 tone = 0.55 * grain + 0.10 * fine + 0.05 * pnoise(1, 4)
 tone = (tone - tone.min()) / (tone.max() - tone.min())
+tone = 0.55 * tone  # soften: keep grain subtle behind small text
 
 light = np.array([0xEE, 0xDC, 0xA8], float)
-dark = np.array([0xCF, 0xA9, 0x62], float)
+dark = np.array([0xC4, 0x9A, 0x52], float)
 img = light + (dark - light) * tone[..., None]
 im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8).transpose(1, 0, 2))
 im = im.filter(ImageFilter.GaussianBlur(0.4))
