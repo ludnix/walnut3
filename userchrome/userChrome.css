@@ -37,7 +37,6 @@
 
   /* Spaces bar (left icon column) */
   --spaces-bg-color: #c59b51 !important;
-  --spaces-bg-image: url("walnut3-wood.png") !important;
   --spaces-button-active-bg-color: #e1991c !important;
 
 
@@ -165,4 +164,10 @@ calendar-minimonth {
 .minimonth-nav-btn:hover,
 .minimonth-header-btn:hover {
   background-color: rgba(225, 153, 28, 0.35) !important;
+}
+
+/* Spaces bar wood: url() inside a custom property resolves against Thunderbird's own sheet,
+   so apply the image directly instead of through --spaces-bg-image. */
+.spaces-toolbar:not([hidden]) {
+  background-image: url("walnut3-wood.png") !important;
 }
