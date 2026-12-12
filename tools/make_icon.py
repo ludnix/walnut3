@@ -29,4 +29,6 @@ y = (S - (bbox[3] - bbox[1])) / 2 - bbox[1] + 2
 d.text((x + 2, y + 3), "W", font=font, fill=(0x4A, 0x2C, 0x06))      # shadow
 d.text((x, y), "W", font=font, fill=(0xE1, 0x99, 0x1C))              # amber
 icon.paste(base, (0, 0), mask)
-icon.save(sys.argv[1] if len(sys.argv) > 1 else "theme/icon.png")
+out = sys.argv[1] if len(sys.argv) > 1 else "theme/icon.png"
+icon.save(out)
+icon.resize((48, 48), Image.LANCZOS).save(out.replace("icon.png", "icon-48.png"))
