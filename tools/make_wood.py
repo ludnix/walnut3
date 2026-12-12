@@ -29,8 +29,8 @@ tone = 0.55 * grain + 0.10 * fine + 0.05 * pnoise(1, 4)
 tone = (tone - tone.min()) / (tone.max() - tone.min())
 tone = 0.55 * tone  # soften: keep grain subtle behind small text
 
-light = np.array([0xEE, 0xDC, 0xA8], float)
-dark = np.array([0xC4, 0x9A, 0x52], float)
+light = np.array([0xF2, 0xD7, 0xA4], float)
+dark = np.array([0xCA, 0x91, 0x4C], float)
 img = light + (dark - light) * tone[..., None]
 im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8).transpose(1, 0, 2))
 im = im.filter(ImageFilter.GaussianBlur(0.4))

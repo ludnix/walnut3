@@ -6,63 +6,63 @@
 
 :root, :host {
   /* Surfaces: message list, panes, today pane */
-  --color-surface-base:   #f4e8c6 !important;
-  --color-surface-subtle: #eddcae !important;
+  --color-surface-base:   #f6e5c4 !important;
+  --color-surface-subtle: #f0d8ab !important;
   --color-surface-raised: #f9f0d8 !important;
-  --color-surface-lower:  #c9a05a !important;
-  --color-surface-deep:   #d9bd80 !important;
+  --color-surface-lower:  #cf9754 !important;
+  --color-surface-deep:   #ddb67c !important;
   --color-surface-border: #b98a3e !important;
-  --tree-view-bg: #f4e8c6 !important;
+  --tree-view-bg: #f6e5c4 !important;
   --tree-card-background: #f6ebcb !important;
-  --tree-card-border: #cfae6c !important;
+  --tree-card-border: #d4a767 !important;
 
   /* Layout surfaces */
-  --layout-background-0: #f4e8c6 !important;
-  --layout-background-1: #e6d09a !important;
-  --layout-background-2: #ddc27f !important;
-  --layout-background-3: #e9d6a3 !important;
-  --layout-background-4: #cfa95c !important;
+  --layout-background-0: #f6e5c4 !important;
+  --layout-background-1: #eacb96 !important;
+  --layout-background-2: #e2bb7a !important;
+  --layout-background-3: #ecd19f !important;
+  --layout-background-4: #d5a056 !important;
   --layout-border-0: #b98a3e !important;
   --layout-border-1: #a67a30 !important;
   --layout-border-2: #8a5a12 !important;
   --layout-color-1: #2b1a05 !important;
 
   /* Sidebars (folder pane, today pane) */
-  --sidebar-background: #e6cf93 !important;
-  --sidebar-background-color: #e6cf93 !important;
+  --sidebar-background: #eac98f !important;
+  --sidebar-background-color: #eac98f !important;
 
   /* Selection: amber */
   --selected-item-color: #e1991c !important;
   --selected-item-text-color: #ffffff !important;
 
   /* Spaces bar (left icon column) */
-  --spaces-bg-color: #c59b51 !important;
+  --spaces-bg-color: #cb924b !important;
   --spaces-bg-image: url("walnut3-wood.png") !important;
   --spaces-button-active-bg-color: #e1991c !important;
 
 
   /* Calendar views (day/week/month grids) */
   --viewBackground: #f7edcf !important;
-  --viewWeekendBackground: #eedcaa !important;
-  --viewOffTimeBackground: #efe0b4 !important;
+  --viewWeekendBackground: #f1d7a7 !important;
+  --viewOffTimeBackground: #f2dcb1 !important;
   --viewTodayBackground: #f2dea8 !important;
-  --viewTodayOffBackground: #e8d095 !important;
-  --viewTodayWeekendBackground: #e8cf92 !important;
+  --viewTodayOffBackground: #ecca91 !important;
+  --viewTodayWeekendBackground: #ecc98e !important;
   --viewCalendarHeaderBackground: rgba(138, 90, 18, 0.12) !important;
   --viewBorderColor: #b98a3e !important;
-  --viewMonthOtherBackground: #e6d09a !important;
-  --viewMonthDayOtherBackground: #e9d7a6 !important;
-  --viewMonthDayOffLabelBackground: #dcc386 !important;
-  --viewMonthWeekLabelBackground: #d9bd80 !important;
+  --viewMonthOtherBackground: #eacb96 !important;
+  --viewMonthDayOtherBackground: #ecd2a3 !important;
+  --viewMonthDayOffLabelBackground: #e0bd82 !important;
+  --viewMonthWeekLabelBackground: #ddb67c !important;
   --viewDayLabelSelectedBackground: #e1991c !important;
   --viewDragboxBackground: #e1991c !important;
   --viewDropshadowBackground: #e1991c !important;
   --sidebar-border: #8a5a12 !important;
 
   /* Mini-month date picker (calendar sidebar, today pane) */
-  --mmMainBackground: #f1e2b8 !important;
+  --mmMainBackground: #f4deb5 !important;
   --mmMainBorderColor: #b98a3e !important;
-  --mmBoxBackground: #dcc386 !important;
+  --mmBoxBackground: #e0bd82 !important;
   --mmBoxBorderColor: #b98a3e !important;
   --mmBoxItemColor: #6b4a12 !important;
   --mmDayColor: #2b1a05 !important;
@@ -82,12 +82,12 @@
 /* Explicit backstops for the message list and today pane */
 #threadPane > tree-view,
 #threadTree {
-  background-color: #f4e8c6 !important;
+  background-color: #f6e5c4 !important;
 }
 #today-pane-panel,
 #today-pane-panel .agenda-container,
 #agenda {
-  background-color: #e6cf93 !important;
+  background-color: #eac98f !important;
   color: #2b1a05 !important;
 }
 
@@ -125,9 +125,9 @@ button:not([disabled]):active,
 #listSplitter,
 splitter {
   background-color: #b98a3e !important;
-  background-image: linear-gradient(to bottom, #d9bd80, #a67a30) !important;
+  background-image: linear-gradient(to bottom, #ddb67c, #a67a30) !important;
   border-color: #8a5a12 !important;
 }
 #calsidebar_splitter, #today-splitter, #listSplitter {
-  background-image: linear-gradient(to right, #d9bd80, #a67a30) !important;
+  background-image: linear-gradient(to right, #ddb67c, #a67a30) !important;
 }
