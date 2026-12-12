@@ -59,6 +59,22 @@
   --viewDropshadowBackground: #e1991c !important;
   --sidebar-border: #8a5a12 !important;
 
+  /* Mini-month date picker (calendar sidebar, today pane) */
+  --mmMainBackground: #f1e2b8 !important;
+  --mmMainBorderColor: #b98a3e !important;
+  --mmBoxBackground: #dcc386 !important;
+  --mmBoxBorderColor: #b98a3e !important;
+  --mmBoxItemColor: #6b4a12 !important;
+  --mmDayColor: #2b1a05 !important;
+  --mmDayOtherColor: #a8864a !important;
+  --mmDayWeekColor: #8a5a12 !important;
+  --mmDayTodayColor: #2b1a05 !important;
+  --mmDayTodayBackground: rgba(225, 153, 28, 0.25) !important;
+  --mmDaySelectedColor: #2b1a05 !important;
+  --mmDaySelectedBackground: rgba(225, 153, 28, 0.45) !important;
+  --mmDaySelectedBorderColor: #e1991c !important;
+  --mmDayBusyColor: #c9770a !important;
+
   /* Tabs */
   --tabline-color: #8a5a12 !important;
 }
