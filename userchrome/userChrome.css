@@ -131,3 +131,38 @@ splitter {
 #calsidebar_splitter, #today-splitter, #listSplitter {
   background-image: linear-gradient(to right, #d9bd80, #a67a30) !important;
 }
+
+/* Mini-month date picker: the widget sets its variables on itself, so override there */
+calendar-minimonth {
+  --mmMainBackground: #f1e2b8 !important;
+  --mmMainBorderColor: #b98a3e !important;
+  --mmBoxBackground: #dcc386 !important;
+  --mmBoxBorderColor: #b98a3e !important;
+  --mmBoxItemColor: #6b4a12 !important;
+  --mmBoxItemBorderColor: #b98a3e !important;
+  --mmDayColor: #2b1a05 !important;
+  --mmDayOtherColor: #a8864a !important;
+  --mmDayWeekColor: #8a5a12 !important;
+  --mmDayTodayColor: #2b1a05 !important;
+  --mmDayTodayBackground: rgba(225, 153, 28, 0.25) !important;
+  --mmDayTodayBorderColor: #e1991c !important;
+  --mmDaySelectedColor: #2b1a05 !important;
+  --mmDaySelectedBackground: rgba(225, 153, 28, 0.45) !important;
+  --mmDaySelectedBorderColor: #e1991c !important;
+  --mmDayBusyColor: #c9770a !important;
+}
+.minimonth-nav-section {
+  background-color: #dcc386 !important;
+  border-color: #b98a3e !important;
+}
+.minimonth-header button,
+.minimonth-header-btn,
+.minimonth-nav-btn {
+  stroke: #2b1a05 !important;
+  color: #2b1a05 !important;
+  background-color: transparent !important;
+}
+.minimonth-nav-btn:hover,
+.minimonth-header-btn:hover {
+  background-color: rgba(225, 153, 28, 0.35) !important;
+}
