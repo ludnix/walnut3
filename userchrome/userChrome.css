@@ -40,6 +40,25 @@
   --spaces-bg-image: url("walnut3-wood.png") !important;
   --spaces-button-active-bg-color: #e1991c !important;
 
+
+  /* Calendar views (day/week/month grids) */
+  --viewBackground: #f7edcf !important;
+  --viewWeekendBackground: #eedcaa !important;
+  --viewOffTimeBackground: #efe0b4 !important;
+  --viewTodayBackground: #f2dea8 !important;
+  --viewTodayOffBackground: #e8d095 !important;
+  --viewTodayWeekendBackground: #e8cf92 !important;
+  --viewCalendarHeaderBackground: rgba(138, 90, 18, 0.12) !important;
+  --viewBorderColor: #b98a3e !important;
+  --viewMonthOtherBackground: #e6d09a !important;
+  --viewMonthDayOtherBackground: #e9d7a6 !important;
+  --viewMonthDayOffLabelBackground: #dcc386 !important;
+  --viewMonthWeekLabelBackground: #d9bd80 !important;
+  --viewDayLabelSelectedBackground: #e1991c !important;
+  --viewDragboxBackground: #e1991c !important;
+  --viewDropshadowBackground: #e1991c !important;
+  --sidebar-border: #8a5a12 !important;
+
   /* Tabs */
   --tabline-color: #8a5a12 !important;
 }
@@ -79,4 +98,20 @@ button:not([disabled]):active,
 }
 .tabmail-tab:not([selected]) .tab-label {
   color: #1c1002 !important;
+}
+
+/* Splitters / dividers: dark walnut bar instead of white */
+#calendar-view-splitter,
+#calendar-task-view-splitter,
+#calsidebar_splitter,
+#today-splitter,
+#today-pane-splitter,
+#listSplitter,
+splitter {
+  background-color: #b98a3e !important;
+  background-image: linear-gradient(to bottom, #d9bd80, #a67a30) !important;
+  border-color: #8a5a12 !important;
+}
+#calsidebar_splitter, #today-splitter, #listSplitter {
+  background-image: linear-gradient(to right, #d9bd80, #a67a30) !important;
 }
