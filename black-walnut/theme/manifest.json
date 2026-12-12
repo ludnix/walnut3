@@ -1,0 +1,65 @@
+{
+  "manifest_version": 2,
+  "name": "Black Walnut",
+  "version": "1.0",
+  "description": "Dark eastern black walnut take on the Walnut3 theme.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "black-walnut@ludnix.local",
+      "strict_min_version": "115.0"
+    }
+  },
+  "icons": {
+    "48": "icon-48.png",
+    "128": "icon.png"
+  },
+  "theme": {
+    "images": {
+      "additional_backgrounds": [
+        "images/wood.png"
+      ]
+    },
+    "properties": {
+      "additional_backgrounds_alignment": [
+        "left top"
+      ],
+      "additional_backgrounds_tiling": [
+        "repeat"
+      ],
+      "color_scheme": "dark"
+    },
+    "colors": {
+      "frame": "#35241b",
+      "frame_inactive": "#3b2a21",
+      "toolbar": "#3f2b21",
+      "toolbar_text": "#efe2cf",
+      "tab_background_text": "#f6ecda",
+      "tab_selected": "#5a3d2e",
+      "tab_text": "#efe2cf",
+      "tab_line": "#7a5846",
+      "toolbar_field": "#4a362c",
+      "toolbar_field_text": "#f6ecda",
+      "toolbar_field_border": "#7a5846",
+      "toolbar_field_focus": "#4a362c",
+      "toolbar_field_text_focus": "#efe2cf",
+      "toolbar_field_highlight": "#cf8528",
+      "toolbar_field_highlight_text": "#ffffff",
+      "toolbar_top_separator": "#7a5846",
+      "toolbar_bottom_separator": "#7a5846",
+      "toolbar_vertical_separator": "#6a4a3a",
+      "button_background_hover": "#5d4234",
+      "button_background_active": "#6d4a30",
+      "popup": "#36261e",
+      "popup_text": "#efe2cf",
+      "popup_border": "#7a5846",
+      "popup_highlight": "#cf8528",
+      "popup_highlight_text": "#ffffff",
+      "sidebar": "#3a2a22",
+      "sidebar_text": "#efe2cf",
+      "sidebar_border": "#7a5846",
+      "sidebar_highlight": "#cf8528",
+      "sidebar_highlight_text": "#ffffff",
+      "tab_loading": "#cf8528"
+    }
+  }
+}
