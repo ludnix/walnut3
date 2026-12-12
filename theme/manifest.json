@@ -4,7 +4,7 @@
   "version": "1.0",
   "description": "Warm walnut/amber take on the classic Walnut2 Thunderbird theme, as a WebExtension theme.",
   "browser_specific_settings": { "gecko": { "id": "walnut3@ludnix.local", "strict_min_version": "115.0" } },
-  "icons": { "48": "icon.png" },
+  "icons": { "48": "icon.png", "128": "icon.png" },
   "theme": {
     "images": { "additional_backgrounds": ["images/wood.png"] },
     "properties": { "additional_backgrounds_alignment": ["left top"], "additional_backgrounds_tiling": ["repeat"] },
